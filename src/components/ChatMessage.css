@@ -1,0 +1,59 @@
+.chat-message-user {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.chat-message-robot {
+  display: flex;
+  align-items: flex-start;
+}
+
+.chat-user, .chat-robot {
+  padding: 12px 16px;
+  border-radius: 12px;
+  margin-right: 10px;
+  margin-left: 10px;
+  margin-bottom: 8px;
+  max-width: 75%;
+  font-size: 15px;
+  line-height: 1.6;
+  word-wrap: break-word;
+}
+
+.chat-robot {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+  border: 1px solid #2a2a2a;
+  border-bottom-left-radius: 0;
+}
+
+.chat-user {
+  background-color: #00a67e;
+  color: #fff;
+  border-bottom-right-radius: 0;
+}
+
+.chat-message-profile {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  padding: 5px;
+  color: #00a67e;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .chat-user, .chat-robot {
+    max-width: 85%;
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+
+  .chat-message-profile {
+    width: 26px;
+    height: 26px;
+  }
+}
